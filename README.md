@@ -97,7 +97,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 188.7 kB Used in GitHub's Storage 
+> 📦 188.8 kB Used in GitHub's Storage 
  > 
 > 🏆 1,050 Contributions in the Year 2026
  > 
@@ -125,17 +125,17 @@ No Activity Tracked This Week
 **I Mostly Code in Rust** 
 
 ```text
-Rust                     14 repos            █████████░░░░░░░░░░░░░░░░   37.84 % 
-Python                   9 repos             ██████░░░░░░░░░░░░░░░░░░░   24.32 % 
-TypeScript               6 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
-HTML                     4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-JavaScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11 % 
+Rust                     14 repos            █████████░░░░░░░░░░░░░░░░   36.84 % 
+Python                   9 repos             ██████░░░░░░░░░░░░░░░░░░░   23.68 % 
+TypeScript               6 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+HTML                     4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
 ```
 
 
 
 
- Last Updated on 11/12/2026 09:50:14 UTC
+ Last Updated on 12/12/2026 10:15:22 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
